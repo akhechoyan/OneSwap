@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#071c17">
+<meta name="description" content="One Swap: a daily estimation game. Pick three, check the total, make one swap.">
+<title>One Swap · Club Edition</title>
+<!-- Built by build.py from src/. Edit the files in src/, then run: python3 build.py -->
+<style>
+/*@STYLES@*/
+</style>
+</head>
+<body>
+<div class="grain" aria-hidden="true"></div>
+<header class="masthead">
+  <div class="brand">
+    <svg viewBox="0 0 48 48" aria-hidden="true" id="brandOwl"></svg>
+    <div><span class="word">One <i>Swap</i></span><span class="sub">Quiz Club</span></div>
+  </div>
+  <nav class="modes" aria-label="Game mode">
+    <button type="button" id="modeDaily" aria-pressed="true">Daily</button>
+    <button type="button" id="modePractice" aria-pressed="false">Practice</button>
+  </nav>
+  <div class="tools">
+    <button type="button" id="btnStats" aria-label="Statistics" title="Statistics"></button>
+    <button type="button" id="btnSound" aria-label="Sound" aria-pressed="false" title="Sound off"></button>
+    <button type="button" id="btnHelp" aria-label="How to play" title="How to play"></button>
+  </div>
+</header>
+
+<main id="room" class="room" data-phase="READY">
+  <div class="table-wrap"><div id="table" class="table"></div></div>
+  <section class="stage" aria-label="Round">
+    <div id="practiceBar" class="practice-bar" hidden>
+      <label for="topic">Category</label>
+      <select id="topic"></select>
+      <label for="dataset">Question</label>
+      <select id="dataset"></select>
+      <button type="button" id="btnNewRound">New round</button>
+    </div>
+    <div id="intro" class="intro"></div>
+    <article id="sheet" class="sheet" hidden></article>
+  </section>
+</main>
+
+<footer class="foot">
+  <span id="footDate"></span><span class="sep" aria-hidden="true">·</span>
+  <span>Next Daily in <time id="countdown" class="num"></time></span><span class="sep" aria-hidden="true">·</span>
+  <button type="button" id="btnSources" class="link">Sources &amp; rules</button>
+</footer>
+<p id="storageNote" class="storage-note" hidden>Saving is unavailable in this browser. Progress lasts until the tab closes.</p>
+<div id="live" class="sr-only" role="status" aria-live="polite" aria-atomic="true"></div>
+
+<dialog id="modal" aria-labelledby="modalTitle">
+  <div class="modal-head"><h2 id="modalTitle"></h2><button type="button" id="modalClose" aria-label="Close"></button></div>
+  <div id="modalBody"></div>
+</dialog>
+
+<script type="application/json" id="datasets">@DATA@</script>
+<script id="engine">
+/*@ENGINE@*/
+</script>
+<script id="quiz-table">
+/*@TABLE@*/
+</script>
+<script id="app">
+/*@APP@*/
+</script>
+</body>
+</html>

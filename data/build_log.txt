@@ -1,0 +1,103 @@
+world-gdp: no 2023 value for Cuba
+us-cities: missing Honolulu
+movies-gross: Spider-Man: Brand New Day (2026) is recent and still earning — excluded
+movies-gross: Ne Zha 2 (2025) is recent and still earning — excluded
+movies-gross: Zootopia 2 (2025) is recent and still earning — excluded
+movies-gross: The Odyssey (2026) is recent and still earning — excluded
+movies-gross: Avatar: Fire and Ash (2025) is recent and still earning — excluded
+movies-gross: Toy Story 5 (2026) is recent and still earning — excluded
+movies-runtime: Jaws has conflicting values [7440.0, 7800.0] — excluded
+movies-runtime: The Return of the King has conflicting values [12060.0, 15000.0, 15780.0] — excluded
+movies-runtime: Top Gun: Maverick has conflicting values [7800.0, 7860.0] — excluded
+movies-runtime: Independence Day has conflicting values [8640.0, 8700.0] — excluded
+movies-runtime: no value for Wicked
+movies-runtime: Dirty Dancing has conflicting values [5760.0, 6000.0] — excluded
+movies-runtime: The Princess Bride has conflicting values [5640.0, 5820.0] — excluded
+movies-runtime: Ferris Bueller's Day Off has conflicting values [6120.0, 6180.0] — excluded
+movies-runtime: The Breakfast Club has conflicting values [5580.0, 5700.0] — excluded
+movies-age: no unambiguous year for Wicked
+sports-franchise-age: no unambiguous year for Los Angeles Lakers
+celebs-musicians: Dolly Parton has a date of death — excluded
+celebs-musicians: Mariah Carey has conflicting values [('1969-03-27', 11), ('1970-03-27', 11)] — excluded
+celebs-musicians: Alicia Keys has conflicting values [('1981-01-24', 11), ('1981-01-25', 11)] — excluded
+celebs-public: Warren Buffett has a date of death — excluded
+celebs-public: Alex Trebek has a date of death — excluded
+money-revenue: State Grid Corporation of China not in the editorial list (unfamiliar to the audience) — excluded
+money-revenue: UnitedHealth Group not in the editorial list (unfamiliar to the audience) — excluded
+money-revenue: China National Petroleum Corporation not in the editorial list (unfamiliar to the audience) — excluded
+money-revenue: China Petrochemical Corporation not in the editorial list (unfamiliar to the audience) — excluded
+money-revenue: Volkswagen Group not in the editorial list (unfamiliar to the audience) — excluded
+money-revenue: China State Construction Engineering not in the editorial list (unfamiliar to the audience) — excluded
+money-revenue: Samsung Electronics not in the editorial list (unfamiliar to the audience) — excluded
+money-revenue: Industrial and Commercial Bank of China not in the editorial list (unfamiliar to the audience) — excluded
+money-revenue: Meta Platforms not in the editorial list (unfamiliar to the audience) — excluded
+money-revenue: Agricultural Bank of China not in the editorial list (unfamiliar to the audience) — excluded
+money-revenue: China Construction Bank not in the editorial list (unfamiliar to the audience) — excluded
+money-revenue: Ford Motor Company not in the editorial list (unfamiliar to the audience) — excluded
+money-revenue: JD.com not in the editorial list (unfamiliar to the audience) — excluded
+money-revenue: China Life Insurance not in the editorial list (unfamiliar to the audience) — excluded
+money-revenue: Bank of China not in the editorial list (unfamiliar to the audience) — excluded
+money-revenue: Ping An Insurance not in the editorial list (unfamiliar to the audience) — excluded
+money-revenue: China Railway Engineering Corporation not in the editorial list (unfamiliar to the audience) — excluded
+money-revenue: BMW Group not in the editorial list (unfamiliar to the audience) — excluded
+money-founded: no unambiguous year for Walmart
+money-founded: no unambiguous year for Nintendo
+money-founded: no unambiguous year for Target
+money-founded: no unambiguous year for Burger King
+money-founded: no unambiguous year for Pizza Hut
+money-founded: no unambiguous year for Adidas
+money-founded: no unambiguous year for Colgate-Palmolive
+money-founded: no unambiguous year for Warner Bros.
+history-lifespan: no value for William Shakespeare (birth)
+history-lifespan: Marilyn Monroe (death) has conflicting values [('1962-08-04', 11), ('1962-08-05', 11)] — excluded
+history-lifespan: no value for Anne Frank (death)
+history-presidents: Millard Fillmore has conflicting values [('1800-01-07', 11), ('1800-01-17', 11)] — excluded
+history-presidents: incomplete data for Millard Fillmore
+history-days: Donald Trump has a term in progress — excluded
+history-events: no Wikipedia/Wikidata match for "The Beatles' appearances on The Ed Sullivan Show"
+history-events: no unambiguous year for Wright brothers' first flight
+history-events: no unambiguous year for Opening of Ellis Island
+history-events: no unambiguous year for Release of Star Wars
+landmarks-height: Statue of Liberty has conflicting values [46.0, 47.0] — excluded
+landmarks-height: Empire State Building has conflicting values [453.0, 457.2009] — excluded
+landmarks-height: Christ the Redeemer has conflicting values [8.0, 30.1] — excluded
+landmarks-height: CN Tower has conflicting values [447.0, 553.3] — excluded
+landmarks-height: Chrysler Building has conflicting values [252.3, 282.0, 318.9] — excluded
+landmarks-height: Taipei 101 has conflicting values [2.0, 508.0] — excluded
+landmarks-height: no value for Lincoln Memorial
+landmarks-height: Hoover Dam has conflicting values [221.4, 376.0] — excluded
+landmarks-height: no value for Mount Rushmore
+landmarks-height: no value for Disneyland
+landmarks-height: no value for Walt Disney World
+landmarks-height: no value for Grand Central Terminal
+landmarks-height: no value for Fenway Park
+landmarks-height: no value for Wrigley Field
+landmarks-height: no value for Louvre Pyramid
+landmarks-height: no value for Panama Canal
+landmarks-height: no value for Alcatraz
+landmarks-height: no value for Stonehenge
+landmarks-height: no value for Kremlin
+landmarks-height: no value for Machu Picchu
+landmarks-height: no value for Rockefeller Center
+landmarks-height: no value for Times Square
+landmarks-height: no value for Acropolis
+landmarks-height: no value for Buckingham Palace
+landmarks-height: no value for Stratosphere
+landmarks-height: no value for Jefferson Memorial
+landmarks-age: no unambiguous year for Great Pyramid of Giza
+landmarks-age: no unambiguous year for Big Ben
+landmarks-age: no unambiguous year for The Shard
+landmarks-age: no unambiguous year for Mount Rushmore
+landmarks-age: no unambiguous year for Alcatraz
+landmarks-age: no unambiguous year for Stonehenge
+landmarks-age: no unambiguous year for Parthenon
+landmarks-age: no unambiguous year for Acropolis
+landmarks-mountains: Annapurna has conflicting values [7756.0, 8091.0] — excluded
+animals: Domestic cat longevity data quality is "questionable" — excluded
+animals: Cow longevity data quality is "questionable" — excluded
+animals: AnAge has no entry for Equus burchellii (Plains zebra)
+animals: Moose longevity data quality is "low" — excluded
+animals: Emperor penguin longevity data quality is "low" — excluded
+animals: Komodo dragon longevity data quality is "questionable" — excluded
+animals: Walrus longevity data quality is "low" — excluded
+animals: Flamingo longevity data quality is "low" — excluded
